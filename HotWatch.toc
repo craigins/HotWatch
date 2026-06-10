@@ -1,0 +1,8 @@
+## Interface: 20505
+## Title: HotWatch
+## Notes: Resto druid multi-target HoT tracker -- per-tank Lifebloom/Rejuv/Regrowth bars + MotW/Thorns squares. Click-to-assign by name.
+## Author: craigins
+## Version: 0.1
+## SavedVariables: HotWatchDB
+
+HotWatch.lua

@@ -1,0 +1,10 @@
+# Build artifacts
+*.zip
+
+# Editor / OS cruft
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
