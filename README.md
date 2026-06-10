@@ -71,3 +71,6 @@ player isn't in your group (or is out of range for aura data), the widget greys 
 - Optional **Swiftmend-ready** indicator (Rejuv or Regrowth present).
 - Out-of-range / line-of-sight dimming.
 - A horizontal layout option, and per-widget size scaling.
+
+## License
+[MIT](LICENSE) © 2026 Brian Craig
